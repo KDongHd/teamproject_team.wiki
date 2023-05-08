@@ -1,3 +1,8 @@
+### 자신만의 축구팀을 만들고 싶지 않으세요? 저희 프로그램이 도와드리겠습니다.
+
+![](https://github.com/KDongHd/teamproject_team/raw/main/images/formation.png)
+
+# 목차
 **0.**[home](https://github.com/KDongHd/teamproject_team/wiki)
 
 **1. 서비스**
