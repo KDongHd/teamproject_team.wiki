@@ -1,18 +1,13 @@
-# teamproject_team
-![](https://github.com/KDongHd/teamproject_team/raw/main/images/formation.png)
+**0.**[home](https://github.com/KDongHd/teamproject_team/wiki)
 
-## 팀프로젝트 주제
-자신만의 축구팀 만들기 !!
+**1. 서비스**
+- [사용 가이드](https://github.com/KDongHd/teamproject_team/wiki/%EC%82%AC%EC%9A%A9-%EA%B0%80%EC%9D%B4%EB%93%9C)
+- [서비스 상세](https://github.com/KDongHd/teamproject_team/wiki/%EC%84%9C%EB%B9%84%EC%8A%A4-%EC%83%81%EC%84%B8)
 
-## 팀프로젝트에 대한 소개
-자신만의 축구팀을 만들고 싶지 않으세요? 저희 프로그램이 도와드리겠습니다.
-
-## project 에 포함시킬 기능 설명
-선수 조회 선수 추가 특정 선수 team, name, league 조회 자기 팀 추가 자기 팀 포메이션 추가 자기팀 조회 자기팀 삭제 자기팀 선수 삭제 자기팀 포메이션 변경
-## 개발환경 및 언어
-C언어 ubuntu 20.04.6 LTS
-
-## 팀소개 및 팀원이 맡은 역활
-21800068 김동환 -> 자기팀 포메이션추가, 자기팀 조회, 자기팀 삭제 , 자기팀 선수삭제 기능추가 21800204 김형진 -> 선수조회, 선수추가 특정선수조회, 자기팀 포메이션변경 기능추가
+**2. 디자인**
 
 
+**3. 협업**
+
+
+**4.**[회고](https://github.com/KDongHd/teamproject_team/wiki/%ED%9A%8C%EA%B3%A0)
