@@ -1,4 +1,4 @@
-**0.**[home](https://github.com/KDongHd/teamproject_team/wiki)
+**0.**[HOME](https://github.com/KDongHd/teamproject_team/wiki)
 
 **1. 서비스**
 - [주제와 소개](https://github.com/KDongHd/teamproject_team/wiki/%EC%A3%BC%EC%A0%9C%EC%99%80-%EC%86%8C%EA%B0%9C)
